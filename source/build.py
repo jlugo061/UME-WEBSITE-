@@ -31,6 +31,12 @@ by_n = {m.get('n'): m for m in man if m.get('n')}
 FEAT_IDS = ['helm-43', 'helm-40', 'boats-17']   # strongest of the newer photos
 by_id = {m['id']: m for m in man}
 feat = [by_n[n] for n in FEAT[:6] if n in by_n] + [by_id[i] for i in FEAT_IDS if i in by_id] + [by_n[n] for n in FEAT[6:] if n in by_n]
+# lead the wiring set with the fuse block and battery switches; wiring-25 moves to the next wiring slot
+wi = [k for k, m in enumerate(feat) if m['c'] == 'wiring']
+if wi and 'wiring-11' in by_id:
+    ws = [by_id['wiring-11']] + [feat[k] for k in wi]
+    for k, m in zip(wi, ws): feat[k] = m
+    feat += ws[len(wi):]
 rest = [m for m in man if m not in feat]
 order = ['helm', 'blackout', 'radar', 'wiring', 'boats', 'fab', 'av', 'shop']
 cats = {c: sorted([m for m in rest if m['c'] == c], key=lambda m: m.get('added', ''), reverse=True) for c in order}

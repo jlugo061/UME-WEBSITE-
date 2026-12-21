@@ -619,9 +619,9 @@
   "id": "wiring-02",
   "c": "wiring",
   "n": 4,
-  "w": 1200,
+  "w": 1344,
   "h": 1600,
-  "col": "#3b3a3b"
+  "col": "#393838"
  },
  {
   "id": "wiring-05",
@@ -747,9 +747,9 @@
   "id": "wiring-25",
   "c": "wiring",
   "n": 238,
-  "w": 1200,
-  "h": 1600,
-  "col": "#383e3f"
+  "w": 1536,
+  "h": 1170,
+  "col": "#4b4343"
  },
  {
   "id": "wiring-26",
@@ -1442,5 +1442,25 @@
   "h": 1200,
   "added": "2026-10-18",
   "col": "#4b5d64"
+ },
+ {
+  "id": "wiring-40",
+  "c": "wiring",
+  "n": null,
+  "added": "2026-12-21",
+  "w": 1200,
+  "h": 1600,
+  "col": "#454440",
+  "alt": "JL Audio amplifier mounted on an access door with bundled wiring"
+ },
+ {
+  "id": "shop-13",
+  "c": "shop",
+  "n": null,
+  "added": "2026-12-21",
+  "w": 1200,
+  "h": 1600,
+  "col": "#3b4041",
+  "alt": "Garmin display being wired in at the helm"
  }
 ]

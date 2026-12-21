@@ -49,11 +49,12 @@
  },
  {
   "id": "helm-09",
-  "c": "helm",
+  "c": "blackout",
   "n": 50,
-  "w": 1200,
-  "h": 1600,
-  "col": "#3b3e3f"
+  "w": 1536,
+  "h": 1330,
+  "col": "#373c3e",
+  "alt": "Black panel housing on a helm at the dock"
  },
  {
   "id": "helm-11",
@@ -1363,5 +1364,15 @@
   "col": "#494946",
   "alt": "Starlink panel and Garmin open-array radar on a Yellowfin hardtop",
   "cap": "Yellowfin \u00b7 Starlink and Garmin radar"
+ },
+ {
+  "id": "blackout-21",
+  "n": null,
+  "w": 1600,
+  "h": 1200,
+  "col": "#383c3e",
+  "c": "blackout",
+  "added": "2026-12-21",
+  "alt": "Blacked-out helm with twin Garmin displays lit up"
  }
 ]

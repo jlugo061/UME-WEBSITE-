@@ -292,6 +292,10 @@ p { margin: 0; }
 .js .row-img { clip-path: inset(0 0 100% 0 round 18px); transition: clip-path 1.2s var(--ease); }
 .js .row.in .row-img { clip-path: inset(0 0 0 0 round 18px); }
 .row.in .row-img img, .no-js .row-img img { transform: scale(1); }
+/* photo with a vertical clip beside it; phones show the clip alone */
+.row-img.duo { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px; background: var(--bg); aspect-ratio: 16 / 11; }
+.row-img.duo img { min-height: 0; border-radius: 0; }
+.row-img.duo video { height: 100%; aspect-ratio: 9 / 16; object-fit: cover; min-height: 0; }
 .row-copy { display: grid; gap: 16px; align-content: center; }
 .js .row-copy { opacity: 0; transform: translateY(30px); transition: opacity 1s var(--ease) .25s, transform 1s var(--ease) .25s; }
 .js .row.in .row-copy { opacity: 1; transform: none; }
@@ -307,6 +311,9 @@ p { margin: 0; }
   .row-img { margin-inline: calc(-1 * var(--gutter)); border-radius: 0; }
   .js .row-img { clip-path: inset(0 0 100% 0); } .js .row.in .row-img { clip-path: inset(0); }
   .rows { gap: 64px; }
+  .row-img.duo { display: block; aspect-ratio: 4 / 5; }
+  .row-img.duo img { display: none; }
+  .row-img.duo video { width: 100%; aspect-ratio: auto; object-position: 50% 42%; }
 }
 
 /* ---------- HULLS marquee ---------- */

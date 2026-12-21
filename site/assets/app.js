@@ -191,6 +191,14 @@ var STORIES = [
   render(0);
 })();
 
+/* ---------------- short silent clips: play only while on screen ---------------- */
+(function () {
+  var clips = $$('video[data-loop]'); if (!clips.length) return;
+  if (still || !('IntersectionObserver' in window)) { clips.forEach(function (v) { v.controls = true; }); return; }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { var p = e.target.play(); if (p) p.catch(function () { e.target.controls = true; }); } else e.target.pause(); }); }, { threshold: 0.25 });
+  clips.forEach(function (v) { v.muted = true; io.observe(v); });
+})();
+
 /* ---------------- parallax on full-bleed photos ---------------- */
 if (!still) {
   var pars = $$('.par');

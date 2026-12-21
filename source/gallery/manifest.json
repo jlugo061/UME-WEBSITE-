@@ -689,19 +689,21 @@
  },
  {
   "id": "radar-02",
-  "c": "radar",
+  "c": "starlink",
   "n": 30,
   "w": 1600,
   "h": 1200,
-  "col": "#4d4d4c"
+  "col": "#4d4d4c",
+  "alt": "Starlink panel mounted flat on a boat hardtop"
  },
  {
   "id": "radar-03",
-  "c": "radar",
+  "c": "starlink",
   "n": 32,
   "w": 1600,
   "h": 1200,
-  "col": "#4c4c4c"
+  "col": "#4c4c4c",
+  "alt": "Starlink panel mounted flat on a boat hardtop"
  },
  {
   "id": "radar-04",
@@ -713,11 +715,12 @@
  },
  {
   "id": "radar-05",
-  "c": "radar",
+  "c": "starlink",
   "n": 35,
   "w": 1600,
   "h": 1200,
-  "col": "#434445"
+  "col": "#434445",
+  "alt": "Starlink panel mounted flat on a boat hardtop"
  },
  {
   "id": "radar-06",
@@ -769,19 +772,21 @@
  },
  {
   "id": "radar-12",
-  "c": "radar",
+  "c": "starlink",
   "n": 163,
   "w": 1600,
   "h": 1200,
-  "col": "#354455"
+  "col": "#354455",
+  "alt": "Starlink panel mounted flat on a boat hardtop"
  },
  {
   "id": "radar-13",
-  "c": "radar",
+  "c": "starlink",
   "n": 165,
   "w": 1200,
   "h": 1600,
-  "col": "#37475a"
+  "col": "#37475a",
+  "alt": "Starlink panel mounted flat on a boat hardtop"
  },
  {
   "id": "radar-14",
@@ -1374,5 +1379,25 @@
   "h": 360,
   "col": "#3a4148",
   "alt": "Three displays set in one black helm panel"
+ },
+ {
+  "id": "starlink-01",
+  "c": "starlink",
+  "n": null,
+  "w": 1536,
+  "h": 1240,
+  "added": "2026-12-21",
+  "col": "#27343f",
+  "alt": "Starlink panel on a hardtop at the dock"
+ },
+ {
+  "id": "starlink-02",
+  "c": "starlink",
+  "n": null,
+  "w": 1600,
+  "h": 1200,
+  "added": "2026-12-21",
+  "col": "#494946",
+  "alt": "Starlink panel and Garmin open-array radar on one hardtop"
  }
 ]

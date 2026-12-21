@@ -3,7 +3,7 @@
 Add new work photos here and the site updates itself.
 
 1. On github.com, open the folder for the photo's category:
-   `helm` (finished helms) · `blackout` (black panels) · `fab` (fabrication in progress) · `wiring` · `radar` (radar, cameras, antennas, Starlink) · `av` (audio & TVs) · `boats` · `shop` (the crew at work)
+   `helm` (finished helms) · `blackout` (black panels) · `fab` (fabrication in progress) · `wiring` · `starlink` · `radar` (radar, cameras, antennas) · `av` (audio & TVs) · `boats` · `shop` (the crew at work)
 **Videos:** drop .mov or .mp4 clips into `videos` (or any category folder). Each is trimmed to 20 seconds, with sound and location data removed, and shows up in the gallery's Videos filter.
 
 2. Click **Add file → Upload files**, drop the photos in (iPhone HEIC is fine), and commit.

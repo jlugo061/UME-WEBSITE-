@@ -316,6 +316,22 @@ p { margin: 0; }
   .row-img.duo video { width: 100%; aspect-ratio: auto; object-position: 50% 42%; }
 }
 
+/* ---------- STARLINK ---------- */
+.sl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
+.sl-copy { display: grid; gap: 22px; }
+.sl-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border-top: 1px solid var(--line); }
+.sl-list li { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.sl-list b { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; }
+.sl-list span { color: var(--fg-dim); }
+.sl-media { display: grid; grid-template-columns: 1.25fr 1fr; grid-template-rows: 1fr 1fr; gap: 12px; aspect-ratio: 1 / 1; }
+.sl-media .sl-tile { grid-column: auto; min-height: 0; padding: 0; }
+.sl-media .sl-tile.big { grid-row: 1 / -1; }
+.sl-media .sl-tile img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; }
+.sl-media .sl-tile.big img { object-position: 60% 60%; }
+.sl-media .sl-tile:nth-child(2) img { object-position: 60% 100%; }
+@media (max-width: 960px) { .sl { grid-template-columns: minmax(0, 1fr); } .sl-media { aspect-ratio: 5 / 4; order: -1; } }
+@media (max-width: 480px) { .sl-list li { grid-template-columns: 1fr; gap: 2px; } }
+
 /* ---------- HULLS marquee ---------- */
 .hulls { padding-block: clamp(56px, 7vw, 90px); background: var(--ink); overflow: hidden; border-block: 1px solid var(--line); }
 .hulls-label { text-align: center; font-family: var(--font-mono); font-size: .76rem; letter-spacing: .18em; text-transform: uppercase; color: var(--fg-dim); margin-bottom: 28px; }

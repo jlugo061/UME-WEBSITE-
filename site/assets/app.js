@@ -11,8 +11,8 @@ function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
 /* ---------------- data ---------------- */
 var GD = JSON.parse($('#gdata').textContent);
 var DATA = GD.items, PREVIEW = !!GD.preview;
-var CATS = { video: 'Videos', helm: 'Helms & displays', blackout: 'Black panels', fab: 'Fabrication', wiring: 'Wiring', radar: 'Radar, cameras & comms', av: 'Audio & TV', boats: 'Boats', shop: 'In the shop' };
-var ALT = { helm: 'Finished boat helm with flush-mounted displays', blackout: 'Black Starboard helm panel', fab: 'Helm panel fabrication in progress', wiring: 'Clean, labeled console wiring', radar: 'Radar, camera or antenna install on a hardtop', av: 'Onboard TV or audio install', boats: 'Customer boat', shop: 'UME crew at work' };
+var CATS = { video: 'Videos', helm: 'Helms & displays', blackout: 'Black panels', fab: 'Fabrication', wiring: 'Wiring', starlink: 'Starlink', radar: 'Radar, cameras & comms', av: 'Audio & TV', boats: 'Boats', shop: 'In the shop' };
+var ALT = { helm: 'Finished boat helm with flush-mounted displays', blackout: 'Black Starboard helm panel', fab: 'Helm panel fabrication in progress', wiring: 'Clean, labeled console wiring', starlink: 'Starlink panel on a boat hardtop', radar: 'Radar, camera or antenna install on a hardtop', av: 'Onboard TV or audio install', boats: 'Customer boat', shop: 'UME crew at work' };
 function P(d, size) { if (d.v) return size ? 'media/v/' + d.i + '.webp' : 'media/v/' + d.i + '.mp4'; if (PREVIEW) size = 't'; return 'images/g/' + (size ? size + '/' : '') + d.i + '.webp'; }
 function capOf(d) { return d.cap || CATS[d.c] || ''; }
 $$('[data-total]').forEach(function (el) { el.textContent = DATA.filter(function (d) { return !d.v; }).length; });
@@ -257,7 +257,7 @@ $('#gallery').addEventListener('click', function (e) {
   var t = e.target.closest('.tile'); if (!t) return;
   openLb(gList.map(function (d) { return { f: P(d), cap: capOf(d), v: d.v, p: d.v ? P(d, 'p') : '' }; }), +t.getAttribute('data-i'));
 });
-$$('.row-go').forEach(function (b) { b.addEventListener('click', function () { setFilter(b.getAttribute('data-go')); $('#work').scrollIntoView({ behavior: smooth }); }); });
+$$('[data-go]').forEach(function (b) { b.addEventListener('click', function () { setFilter(b.getAttribute('data-go')); $('#work').scrollIntoView({ behavior: smooth }); }); });
 gRender(false);
 
 /* ---------------- hull marquee: duplicate for a seamless loop ---------------- */

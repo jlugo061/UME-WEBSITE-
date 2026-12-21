@@ -1,6 +1,6 @@
 """Moves new photos from photos-inbox/<category>/ into the gallery.
 
-Drop photos into a category folder (helm, blackout, fab, wiring, radar, av, boats, shop) and push.
+Drop photos into a category folder (helm, blackout, fab, wiring, starlink, radar, av, boats, shop) and push.
 For each photo this makes the 1600 / 720 / 480 px WebP sizes, strips all EXIF (no GPS), adds it to
 source/gallery/manifest.json (newest first in its category) and removes it from the inbox.
 Videos (.mov/.mp4) can go in any category folder or in photos-inbox/videos/: each is trimmed to 20 s,
@@ -12,7 +12,7 @@ sys.path.insert(0, str(ROOT / 'tools'))
 from imgtools import load, write_sizes, avg_color
 
 INBOX, G, MAN = ROOT / 'photos-inbox', ROOT / 'site/images/g', ROOT / 'source/gallery/manifest.json'
-CATS = ['helm', 'blackout', 'fab', 'wiring', 'radar', 'av', 'boats', 'shop']
+CATS = ['helm', 'blackout', 'fab', 'wiring', 'starlink', 'radar', 'av', 'boats', 'shop']
 EXT = {'.jpg', '.jpeg', '.png', '.webp', '.heic', '.heif'}
 man = json.loads(MAN.read_text())
 today = datetime.date.today().isoformat()

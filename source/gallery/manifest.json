@@ -1365,5 +1365,14 @@
   "h": 1600,
   "col": "#3b4041",
   "alt": "Garmin display being wired in at the helm"
+ },
+ {
+  "id": "blackout-20",
+  "c": "blackout",
+  "n": null,
+  "w": 480,
+  "h": 360,
+  "col": "#3a4148",
+  "alt": "Three displays set in one black helm panel"
  }
 ]

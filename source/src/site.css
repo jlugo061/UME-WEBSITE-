@@ -331,7 +331,8 @@ p { margin: 0; }
 .sl-media .sl-tile.big { grid-row: 1 / -1; }
 .sl-media .sl-tile img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; }
 .sl-media .sl-tile.big img { object-position: 60% 60%; }
-.sl-media .sl-tile:nth-child(2) img { object-position: 60% 100%; }
+.sl-media .sl-tile:nth-child(2) img { object-position: 38% 50%; }
+.sl-media .sl-tile:nth-child(3) img { object-position: 45% 50%; }
 @media (max-width: 960px) { .sl { grid-template-columns: minmax(0, 1fr); } .sl-media { aspect-ratio: 5 / 4; order: -1; } }
 @media (max-width: 480px) { .sl-list li { grid-template-columns: 1fr; gap: 2px; } }
 

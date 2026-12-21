@@ -695,7 +695,8 @@
   "w": 1600,
   "h": 1200,
   "col": "#4d4d4c",
-  "alt": "Starlink panel mounted flat on a boat hardtop"
+  "alt": "Starlink panel on a Yellowfin hardtop",
+  "cap": "Starlink on a Yellowfin"
  },
  {
   "id": "radar-03",
@@ -704,7 +705,8 @@
   "w": 1600,
   "h": 1200,
   "col": "#4c4c4c",
-  "alt": "Starlink panel mounted flat on a boat hardtop"
+  "alt": "Starlink panel on a Yellowfin hardtop",
+  "cap": "Starlink on a Yellowfin"
  },
  {
   "id": "radar-04",
@@ -712,7 +714,9 @@
   "n": 33,
   "w": 1600,
   "h": 1200,
-  "col": "#464644"
+  "col": "#464644",
+  "cap": "Garmin radar on a Yellowfin",
+  "alt": "Garmin open-array radar on a Yellowfin hardtop"
  },
  {
   "id": "radar-05",
@@ -721,7 +725,8 @@
   "w": 1600,
   "h": 1200,
   "col": "#434445",
-  "alt": "Starlink panel mounted flat on a boat hardtop"
+  "alt": "Starlink panel and Garmin open-array radar on a Yellowfin hardtop",
+  "cap": "Yellowfin \u00b7 Starlink and Garmin radar"
  },
  {
   "id": "radar-06",
@@ -1405,6 +1410,7 @@
   "h": 1200,
   "added": "2026-12-21",
   "col": "#494946",
-  "alt": "Starlink panel and Garmin open-array radar on one hardtop"
+  "alt": "Starlink panel and Garmin open-array radar on a Yellowfin hardtop",
+  "cap": "Yellowfin \u00b7 Starlink and Garmin radar"
  }
 ]

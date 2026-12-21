@@ -292,6 +292,9 @@ p { margin: 0; }
 .js .row-img { clip-path: inset(0 0 100% 0 round 18px); transition: clip-path 1.2s var(--ease); }
 .js .row.in .row-img { clip-path: inset(0 0 0 0 round 18px); }
 .row.in .row-img img, .no-js .row-img img { transform: scale(1); }
+/* two photos side by side */
+.row-img.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: var(--bg); }
+.row-img.pair img { min-height: 0; }
 /* photo with a vertical clip beside it; phones show the clip alone */
 .row-img.duo { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px; background: var(--bg); aspect-ratio: 16 / 11; }
 .row-img.duo img { min-height: 0; border-radius: 0; }

@@ -681,11 +681,12 @@
  },
  {
   "id": "radar-01",
-  "c": "radar",
+  "c": "night",
   "n": 2,
   "w": 1200,
   "h": 1600,
-  "col": "#444a4f"
+  "col": "#444a4f",
+  "alt": "SIONYX night vision camera on a hardtop"
  },
  {
   "id": "radar-02",
@@ -724,11 +725,12 @@
  },
  {
   "id": "radar-06",
-  "c": "radar",
+  "c": "night",
   "n": 40,
   "w": 1200,
   "h": 1600,
-  "col": "#4b4e50"
+  "col": "#4b4e50",
+  "alt": "SIONYX night vision camera and Simrad radar on a hardtop"
  },
  {
   "id": "radar-07",
@@ -742,25 +744,28 @@
   "id": "radar-08",
   "c": "radar",
   "n": 84,
-  "w": 1200,
-  "h": 1600,
-  "col": "#343b41"
+  "w": 1536,
+  "h": 1130,
+  "col": "#3f484f",
+  "alt": "Garmin dome radar and spotlight on a hardtop"
  },
  {
   "id": "radar-09",
   "c": "radar",
   "n": 99,
-  "w": 1200,
-  "h": 1600,
-  "col": "#2f3435"
+  "w": 1536,
+  "h": 1120,
+  "col": "#383d40",
+  "alt": "Garmin dome radar and air horns on a hardtop"
  },
  {
   "id": "radar-10",
-  "c": "radar",
+  "c": "night",
   "n": 136,
-  "w": 1200,
-  "h": 1600,
-  "col": "#2c3942"
+  "w": 1536,
+  "h": 1130,
+  "col": "#313f4c",
+  "alt": "Garmin open-array radar and FLIR thermal camera on a hardtop"
  },
  {
   "id": "radar-11",
@@ -790,19 +795,21 @@
  },
  {
   "id": "radar-14",
-  "c": "radar",
+  "c": "night",
   "n": 167,
   "w": 1200,
   "h": 1600,
-  "col": "#394654"
+  "col": "#394654",
+  "alt": "FLIR thermal camera and light bar on a hardtop"
  },
  {
   "id": "radar-15",
-  "c": "radar",
+  "c": "night",
   "n": 168,
   "w": 1200,
   "h": 1600,
-  "col": "#3b4a5b"
+  "col": "#3b4a5b",
+  "alt": "FLIR thermal camera on a hardtop"
  },
  {
   "id": "radar-16",

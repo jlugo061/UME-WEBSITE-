@@ -38,7 +38,7 @@ if wi and 'wiring-11' in by_id:
     for k, m in zip(wi, ws): feat[k] = m
     feat += ws[len(wi):]
 rest = [m for m in man if m not in feat]
-order = ['helm', 'blackout', 'starlink', 'radar', 'wiring', 'boats', 'fab', 'av', 'shop']
+order = ['helm', 'blackout', 'starlink', 'radar', 'night', 'wiring', 'boats', 'fab', 'av', 'shop']
 cats = {c: sorted([m for m in rest if m['c'] == c], key=lambda m: m.get('added', ''), reverse=True) for c in order}
 seq = list(feat)
 while any(cats.values()):

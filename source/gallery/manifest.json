@@ -232,14 +232,6 @@
   "col": "#46494b"
  },
  {
-  "id": "blackout-06",
-  "c": "blackout",
-  "n": 104,
-  "w": 1600,
-  "h": 1200,
-  "col": "#383f46"
- },
- {
   "id": "blackout-07",
   "c": "blackout",
   "n": 153,
@@ -256,22 +248,6 @@
   "col": "#37372f"
  },
  {
-  "id": "blackout-09",
-  "c": "blackout",
-  "n": 162,
-  "w": 1600,
-  "h": 1200,
-  "col": "#24292a"
- },
- {
-  "id": "blackout-10",
-  "c": "blackout",
-  "n": 220,
-  "w": 1200,
-  "h": 1600,
-  "col": "#43474a"
- },
- {
   "id": "blackout-11",
   "c": "blackout",
   "n": 229,
@@ -280,28 +256,12 @@
   "col": "#42403e"
  },
  {
-  "id": "blackout-12",
-  "c": "blackout",
-  "n": 230,
-  "w": 1200,
-  "h": 1600,
-  "col": "#48423d"
- },
- {
   "id": "blackout-13",
   "c": "blackout",
   "n": 231,
   "w": 1200,
   "h": 1600,
   "col": "#453e35"
- },
- {
-  "id": "blackout-14",
-  "c": "blackout",
-  "n": 232,
-  "w": 1200,
-  "h": 1600,
-  "col": "#493e31"
  },
  {
   "id": "blackout-15",
@@ -1065,15 +1025,6 @@
   "h": 900,
   "legacy": "blackpanel-cobia",
   "col": "#363c43"
- },
- {
-  "id": "blackout-18",
-  "c": "blackout",
-  "n": null,
-  "w": 1200,
-  "h": 900,
-  "legacy": "blackpanel-cut",
-  "col": "#3b3f41"
  },
  {
   "id": "blackout-19",

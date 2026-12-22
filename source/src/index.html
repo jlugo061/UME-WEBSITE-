@@ -18,7 +18,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/ume-logo.png">
-<link rel="preload" as="image" href="images/hero.webp" fetchpriority="high">
+<link rel="preload" as="image" href="images/hero.webp" media="(min-width: 761px)" fetchpriority="high">
+<link rel="preload" as="image" href="images/hero-phone.webp" media="(max-width: 760px)" fetchpriority="high">
 <link rel="preload" as="image" href="images/ume-logo.webp">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/saira-condensed-latin-700-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/instrument-sans-latin-400-normal.woff2" crossorigin>
@@ -52,7 +53,7 @@
       <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="nav-actions">
-      <a class="btn btn-glass btn-sm nav-pay" href="https://umepayments.netlify.app/" target="_blank" rel="noopener">Pay invoice</a>
+      <a class="btn btn-sm nav-pay" href="https://umepayments.netlify.app/" target="_blank" rel="noopener">Pay invoice</a>
       <a class="btn btn-primary btn-sm nav-call" href="tel:+17863255690" aria-label="Call (786) 325-5690"><svg><use href="#i-phone"/></svg><span>(786) 325-5690</span></a>
       <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
@@ -61,29 +62,18 @@
 
 <main id="top">
 
-<!-- ============ HERO: full screen, slideshow on desktop, helm video on phones ============ -->
+<!-- ============ HERO: one photo, logo in the open sky above the gear ============ -->
 <section class="hero" id="home">
-  <div class="hero-media" id="heroMedia" aria-hidden="true">
-    <div class="slide on" data-cap="Simrad glass helm"><img src="images/hero.webp" alt="" fetchpriority="high"></div>
-    <div class="slide" data-cap="Blacked-out twin display"><img data-src="images/g/blackout-08.webp" alt=""></div>
-    <div class="slide" data-cap="Dual-display center console"><img data-src="images/g/helm-42.webp" alt=""></div>
-    <div class="slide" data-cap="Radar and camera, live"><img data-src="images/g/blackout-15.webp" alt=""></div>
-    <div class="slide" data-cap="Delivered and running"><img data-src="images/g/boats-13.webp" alt=""></div>
-  </div>
+  <picture class="hero-media"><source media="(max-width: 760px)" srcset="images/hero-phone.webp"><img src="images/hero.webp" alt="Garmin open-array radar and FLIR thermal camera on a hardtop under a clear sky" fetchpriority="high"></picture>
   <div class="hero-shade"></div>
   <div class="hero-content">
-    <span class="logo-plate hero-logo"><img src="images/ume-logo.webp" srcset="images/ume-logo.webp 640w, images/ume-logo-1024.webp 1024w" sizes="260px" alt="Universal Marine Electronics logo" width="260" height="260"></span>
-    <h1 class="hero-title"><span class="ln"><span>Universal Marine</span></span><span class="ln sub"><span>Electronics</span></span></h1>
-    <p class="hero-tag">Marine electronics, rigged right. <span>Family-owned in Davie, FL since 2004.</span></p>
+    <span class="logo-plate hero-logo"><img src="images/ume-logo.webp" srcset="images/ume-logo.webp 640w, images/ume-logo-1024.webp 1024w" sizes="280px" alt="Universal Marine Electronics logo" width="280" height="280"></span>
+    <h1 class="hero-title">Marine electronics, rigged right</h1>
+    <p class="hero-tag">Universal Marine Electronics. Family-owned in Davie, FL since 2004.</p>
     <div class="hero-ctas">
-      <a class="btn btn-primary btn-lg" href="#contact">Start a quote <svg><use href="#i-arrow"/></svg></a>
-      <a class="btn btn-glass btn-lg" href="#before-after">See before &amp; after</a>
+      <a class="btn btn-primary btn-lg" href="#contact">Start a quote</a>
+      <a class="btn btn-lg" href="#before-after">See before &amp; after</a>
     </div>
-  </div>
-  <div class="hero-foot">
-    <span class="hero-cap" id="heroCap">Our work · Simrad glass helm</span>
-    <div class="hero-dots" id="heroDots"></div>
-    <a class="scroll-cue" href="#statement" aria-label="Scroll down"><span></span>Scroll</a>
   </div>
 </section>
 
@@ -149,7 +139,7 @@
     <span class="eyebrow">Signature build</span>
     <h2><span class="nw">The blacked-out</span> helm</h2>
     <p>We replace the screen area of your console with a black plexiglass or matte panel, cut to the exact shape of your dash. Your displays mount flush or overlaid on one clean black face, and the rest of the console stays factory.</p>
-    <div class="feature-ctas"><a class="btn btn-primary btn-lg" href="#contact">Ask about a black panel <svg><use href="#i-arrow"/></svg></a><a class="btn btn-glass btn-lg" href="#story">Watch one come together</a></div>
+    <div class="feature-ctas"><a class="btn btn-primary btn-lg" href="#contact">Ask about a black panel</a><a class="btn btn-lg" href="#story">Watch one come together</a></div>
   </div>
 </section>
 <section class="section steps-sec">
@@ -190,30 +180,33 @@
         <li><b>Wired clean</b><span>Power and cable run and labeled like the rest of your electronics.</span></li>
         <li><b>Ready to use</b><span>Connected and tested before you leave the dock.</span></li>
       </ul>
-      <div class="feature-ctas"><a class="btn btn-primary btn-lg" href="#contact">Ask about Starlink <svg><use href="#i-arrow"/></svg></a><button type="button" class="btn btn-glass btn-lg" data-go="starlink">See installs</button></div>
+      <div class="feature-ctas"><a class="btn btn-primary btn-lg" href="#contact">Ask about Starlink</a><button type="button" class="btn btn-lg" data-go="starlink">See installs</button></div>
       <p class="small">Starlink service is a separate plan, billed by Starlink. Coverage and speed depend on your plan and location.</p>
     </div>
     <div class="sl-media rv" style="--d:1"><button type="button" class="certs-photo sl-tile big" data-full="images/g/radar-13.webp" data-cap="Starlink, FLIR thermal camera and Garmin radar on one hardtop"><img src="images/g/radar-13.webp" alt="Starlink, FLIR thermal camera and Garmin radar on one hardtop" loading="lazy" decoding="async"></button><button type="button" class="certs-photo sl-tile" data-full="images/g/radar-02.webp" data-cap="Starlink on a Yellowfin"><img src="images/g/radar-02.webp" alt="Starlink panel on a Yellowfin hardtop" loading="lazy" decoding="async"><span>Yellowfin</span></button><button type="button" class="certs-photo sl-tile" data-full="images/g/starlink-02.webp" data-cap="Yellowfin · Starlink and Garmin radar"><img src="images/g/starlink-02.webp" alt="Starlink panel and Garmin open-array radar on a Yellowfin hardtop" loading="lazy" decoding="async"><span>Yellowfin</span></button></div>
   </div>
 </section>
 
-<!-- ============ SERVICES: one big photo per row ============ -->
+<!-- ============ SERVICES: a helm display. Press a switch, the screen changes ============ -->
 <section class="section" id="services">
   <div class="wrap">
     <div class="head-row">
-      <div class="head rv"><span class="eyebrow">Services</span><h2>What we install</h2></div>
-      <p class="lead rv" style="--d:1">From a single chartplotter swap to a full electronics package on a new hull, installed to manufacturer spec and the NMEA 0400 standard.</p>
+      <div class="head rv"><h2>What we install</h2></div>
+      <p class="lead rv" style="--d:1">From a single chartplotter swap to a full electronics package on a new hull, installed to manufacturer spec and the NMEA 0400 standard. Press a switch to see each one.</p>
     </div>
-    <div class="rows">
-      <article class="row"><div class="row-img duo"><img src="images/g/helm-30.webp" alt="Custom dual-display helm" loading="lazy" decoding="async"><video data-loop muted loop playsinline preload="none" poster="media/helm-loop.webp" src="media/helm-loop.mp4" aria-label="Walkaround of a finished helm with Garmin displays and blue accent lighting"></video></div><div class="row-copy"><span class="row-n">01</span><h3>Custom helms</h3><p>Single, dual and triple display builds with VHF, autopilot and radar on one clean NMEA 2000 network, laid out around how you run your boat.</p><p class="brands"><b>Garmin</b><span>Simrad</span><span>Raymarine</span><span>Icom</span></p><button class="row-go" data-go="helm">See helm builds <svg><use href="#i-arrow"/></svg></button></div></article>
-      <article class="row"><div class="row-img"><img src="images/g/blackout-02.webp" alt="Black helm panel on the bench" loading="lazy" decoding="async"></div><div class="row-copy"><span class="row-n">02</span><h3><span class="nw">Blacked-out</span> panels</h3><p>A black plexiglass or matte panel cut to your dash, displays flush or overlaid, the rest of the console left factory.</p><button class="row-go" data-go="blackout">See black panels <svg><use href="#i-arrow"/></svg></button></div></article>
-      <article class="row"><div class="row-img"><img src="images/g/radar-10.webp" alt="Garmin open-array radar on a hardtop" loading="lazy" decoding="async"></div><div class="row-copy"><span class="row-n">03</span><h3>Radar &amp; sonar</h3><p>Garmin, Simrad and Raymarine open-array and dome radars, CHIRP, side-scan, forward-facing and live sonar, installed and calibrated.</p><button class="row-go" data-go="radar">See radar work <svg><use href="#i-arrow"/></svg></button></div></article>
-      <article class="row"><div class="row-img pair"><img src="images/g/radar-14.webp" alt="FLIR thermal camera on a hardtop" loading="lazy" decoding="async"><img src="images/g/radar-01.webp" alt="SIONYX night vision camera on a hardtop" loading="lazy" decoding="async"></div><div class="row-copy"><span class="row-n">04</span><h3>Night vision &amp; thermal</h3><p>SIONYX Nightwave, FLIR M-Series and Raymarine thermal cameras, tuned for offshore and inlet runs after dark.</p><button class="row-go" data-go="night">See cameras <svg><use href="#i-arrow"/></svg></button></div></article>
-      <article class="row"><div class="row-img"><img src="images/g/starlink-01.webp" alt="Starlink panel on a hardtop at the dock" loading="lazy" decoding="async"></div><div class="row-copy"><span class="row-n">05</span><h3>Starlink, antennas &amp; comms</h3><p>Starlink marine, Icom and Garmin VHF, AIS, cellular Wi-Fi boosters, KVH and Intellian. Grounded and tuned properly.</p><button class="row-go" data-go="starlink">See Starlink installs <svg><use href="#i-arrow"/></svg></button></div></article>
-      <article class="row"><div class="row-img"><img src="images/g/wiring-25.webp" alt="Clean, labeled wiring in an engine room" loading="lazy" decoding="async"></div><div class="row-copy"><span class="row-n">06</span><h3>Wiring &amp; placement</h3><p>Clean, labeled, loom-wrapped runs to ABYC and NMEA 0400, with every component placed where it is easy to reach and service. Fuse panels, breaker management and troubleshooting.</p><button class="row-go" data-go="wiring">See wiring <svg><use href="#i-arrow"/></svg></button></div></article>
-      <article class="row"><div class="row-img"><img src="images/g/av-01.webp" alt="Pop-up TV in a yacht salon" loading="lazy" decoding="async"></div><div class="row-copy"><span class="row-n">07</span><h3>Audio &amp; TVs</h3><p>JL Audio, Fusion and Wet Sounds systems, plus pop-up and wall-mount TVs for salons, cabins and hardtop lounges.</p><button class="row-go" data-go="av">See audio &amp; TV <svg><use href="#i-arrow"/></svg></button></div></article>
-      <article class="row"><div class="row-img"><img src="images/g/blackout-15.webp" alt="Live camera and radar views on helm displays" loading="lazy" decoding="async"></div><div class="row-copy"><span class="row-n">08</span><h3>Security &amp; cameras</h3><p>Yamaha and Garmin security systems, 360° docking cameras and GOST alarm packages.</p><button class="row-go" data-go="night">See camera installs <svg><use href="#i-arrow"/></svg></button></div></article>
-      <article class="row"><div class="row-img"><img src="images/g/shop-03.webp" alt="Installing a spotlight on a hardtop" loading="lazy" decoding="async"></div><div class="row-copy"><span class="row-n">09</span><h3>Lighting &amp; trolling motors</h3><p>Lumishore, Lumitec and OceanLED lighting, spotlights and light bars. Garmin Force, Minn Kota and Rhodan trolling motors.</p><button class="row-go" data-go="shop">See the crew at work <svg><use href="#i-arrow"/></svg></button></div></article>
+    <div class="mfd" id="mfd">
+      <div class="mfd-screen">
+          <article class="panel" id="svc-1" data-label="Helms"><div class="row-img duo"><img src="images/g/helm-30.webp" alt="Custom dual-display helm" loading="lazy" decoding="async"><video data-loop muted loop playsinline preload="none" poster="media/helm-loop.webp" src="media/helm-loop.mp4" aria-label="Walkaround of a finished helm with Garmin displays and blue accent lighting"></video></div><div class="row-copy"><h3>Custom helms</h3><p>Single, dual and triple display builds with VHF, autopilot and radar on one clean NMEA 2000 network, laid out around how you run your boat.</p><p class="brands"><b>Garmin</b><span>Simrad</span><span>Raymarine</span><span>Icom</span></p><button type="button" class="btn btn-sm" data-go="helm">See helm builds</button></div></article>
+          <article class="panel" id="svc-2" data-label="Black panels"><div class="row-img"><img src="images/g/blackout-02.webp" alt="Black helm panel on the bench" loading="lazy" decoding="async"></div><div class="row-copy"><h3><span class="nw">Blacked-out</span> panels</h3><p>A black plexiglass or matte panel cut to your dash, displays flush or overlaid, the rest of the console left factory.</p><button type="button" class="btn btn-sm" data-go="blackout">See black panels</button></div></article>
+          <article class="panel" id="svc-3" data-label="Radar &amp; sonar"><div class="row-img"><img src="images/g/radar-10.webp" alt="Garmin open-array radar on a hardtop" loading="lazy" decoding="async"></div><div class="row-copy"><h3>Radar &amp; sonar</h3><p>Garmin, Simrad and Raymarine open-array and dome radars, CHIRP, side-scan, forward-facing and live sonar, installed and calibrated.</p><button type="button" class="btn btn-sm" data-go="radar">See radar work</button></div></article>
+          <article class="panel" id="svc-4" data-label="Night vision"><div class="row-img pair"><img src="images/g/radar-14.webp" alt="FLIR thermal camera on a hardtop" loading="lazy" decoding="async"><img src="images/g/radar-01.webp" alt="SIONYX night vision camera on a hardtop" loading="lazy" decoding="async"></div><div class="row-copy"><h3>Night vision &amp; thermal</h3><p>SIONYX Nightwave, FLIR M-Series and Raymarine thermal cameras, tuned for offshore and inlet runs after dark.</p><button type="button" class="btn btn-sm" data-go="night">See cameras</button></div></article>
+          <article class="panel" id="svc-5" data-label="Starlink &amp; comms"><div class="row-img"><img src="images/g/starlink-01.webp" alt="Starlink panel on a hardtop at the dock" loading="lazy" decoding="async"></div><div class="row-copy"><h3>Starlink, antennas &amp; comms</h3><p>Starlink marine, Icom and Garmin VHF, AIS, cellular Wi-Fi boosters, KVH and Intellian. Grounded and tuned properly.</p><button type="button" class="btn btn-sm" data-go="starlink">See Starlink installs</button></div></article>
+          <article class="panel" id="svc-6" data-label="Wiring"><div class="row-img"><img src="images/g/wiring-25.webp" alt="Clean, labeled wiring in an engine room" loading="lazy" decoding="async"></div><div class="row-copy"><h3>Wiring &amp; placement</h3><p>Clean, labeled, loom-wrapped runs to ABYC and NMEA 0400, with every component placed where it is easy to reach and service. Fuse panels and breaker management.</p><button type="button" class="btn btn-sm" data-go="wiring">See wiring</button></div></article>
+          <article class="panel" id="svc-7" data-label="Audio &amp; TV"><div class="row-img"><img src="images/g/av-01.webp" alt="Pop-up TV in a yacht salon" loading="lazy" decoding="async"></div><div class="row-copy"><h3>Audio &amp; TVs</h3><p>JL Audio, Fusion and Wet Sounds systems, plus pop-up and wall-mount TVs for salons, cabins and hardtop lounges.</p><button type="button" class="btn btn-sm" data-go="av">See audio &amp; TV</button></div></article>
+          <article class="panel" id="svc-8" data-label="Security"><div class="row-img"><img src="images/g/blackout-15.webp" alt="Live camera and radar views on helm displays" loading="lazy" decoding="async"></div><div class="row-copy"><h3>Security &amp; cameras</h3><p>Yamaha and Garmin security systems, 360° docking cameras and GOST alarm packages.</p><button type="button" class="btn btn-sm" data-go="night">See camera installs</button></div></article>
+          <article class="panel" id="svc-9" data-label="Lighting"><div class="row-img"><img src="images/g/shop-03.webp" alt="Installing a spotlight on a hardtop" loading="lazy" decoding="async"></div><div class="row-copy"><h3>Lighting &amp; trolling motors</h3><p>Lumishore, Lumitec and OceanLED lighting, spotlights and light bars. Garmin Force, Minn Kota and Rhodan trolling motors.</p><button type="button" class="btn btn-sm" data-go="shop">See the crew at work</button></div></article>
+      </div>
+      <div class="bank" id="bank" role="tablist" aria-label="Services" aria-orientation="horizontal"></div>
     </div>
   </div>
 </section>
@@ -238,8 +231,8 @@
   </div>
   <div class="wall" id="gallery"></div>
   <div class="wrap">
-    <div class="g-more"><button class="btn btn-glass btn-lg" id="gMore" hidden>Show more</button><span class="small" id="gCount"></span></div>
-    <div class="g-foot"><span>New installs go up on Instagram most weeks.</span><a class="btn btn-glass btn-sm" href="https://www.instagram.com/universalmarineelectronics" target="_blank" rel="noopener">Follow @universalmarineelectronics</a></div>
+    <div class="g-more"><button class="btn btn-lg" id="gMore" hidden>Show more</button><span class="small" id="gCount"></span></div>
+    <div class="g-foot"><span>New installs go up on Instagram most weeks.</span><a class="btn btn-sm" href="https://www.instagram.com/universalmarineelectronics" target="_blank" rel="noopener">Follow @universalmarineelectronics</a></div>
   </div>
 </section>
 
@@ -262,7 +255,6 @@
   <div class="feature-shade"></div>
   <div class="wrap why-in">
     <div class="rv">
-      <span class="eyebrow">Why UME</span>
       <h2>A family shop that does it right</h2>
       <p class="lead">Since 2004 we've rigged boats in salt, sun and humidity, so we know which installs hold up down here and which ones don't. You talk to the people who do the work.</p>
     </div>
@@ -281,7 +273,7 @@
 <section class="section" id="area">
   <div class="wrap area">
     <div class="rv">
-      <div class="head" style="margin-bottom:0"><span class="eyebrow">Service area</span><h2>Come to us, or we come to you</h2>
+      <div class="head" style="margin-bottom:0"><h2>Come to us, or we come to you</h2>
         <p class="lead">Trailer it to our indoor shop in Davie, or we work at your marina or dock anywhere from Stuart to Key West.</p></div>
       <dl class="areas">
         <div class="home"><dt>Davie</dt><dd>Indoor shop bay</dd></div>
@@ -302,7 +294,6 @@
   <div class="feature-shade"></div>
   <div class="wrap contact">
     <div class="contact-intro rv">
-      <span class="eyebrow">Get in touch</span>
       <h2>Talk to the shop</h2>
       <p class="lead">You'll get a real person, usually the same day. Tell us the boat and what you want done, and we'll quote it straight with a realistic timeline.</p>
       <div class="reach">
@@ -311,7 +302,7 @@
         <div class="reach-card"><span class="k">Hours</span><span class="v">Mon–Fri 8 am – 5 pm</span><span class="small">Saturday by appointment</span></div>
         <a class="reach-card" href="https://umepayments.netlify.app/" target="_blank" rel="noopener"><span class="k">Already have an invoice?</span><span class="v">Pay it online →</span></a>
       </div>
-      <div class="acts"><a class="btn btn-glass btn-sm" href="sms:+17863255690">Text us</a><button class="btn btn-glass btn-sm copy" data-copy="umeinstall@gmail.com">Copy email</button><a class="btn btn-glass btn-sm" href="https://www.instagram.com/universalmarineelectronics" target="_blank" rel="noopener">Instagram</a></div>
+      <div class="acts"><a class="btn btn-sm" href="sms:+17863255690">Text us</a><button class="btn btn-sm copy" data-copy="umeinstall@gmail.com">Copy email</button><a class="btn btn-sm" href="https://www.instagram.com/universalmarineelectronics" target="_blank" rel="noopener">Instagram</a></div>
     </div>
     <form class="quote rv" style="--d:1" id="quote" name="quote" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="quote">
@@ -332,7 +323,7 @@
       </div>
       <div class="field"><label for="qBuild">What do you want done?</label><textarea id="qBuild" name="details" placeholder="New displays, a black panel, radar, audio, wiring…"></textarea></div>
       <label class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="15" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg><span id="fileLabel">Add a photo of your helm (optional)</span><input type="file" name="photo" id="qPhoto" accept="image/*"></label>
-      <button class="btn btn-primary btn-lg" type="submit" style="justify-self:start">Send request <svg><use href="#i-arrow"/></svg></button>
+      <button class="btn btn-primary btn-lg" type="submit" style="justify-self:start">Send request</button>
       <p class="form-status" id="formStatus" role="status"></p>
     </form>
   </div>
@@ -348,7 +339,7 @@
         <div><h4>Explore</h4><ul><li><a href="#before-after">Before &amp; after</a></li><li><a href="#blacked-out">Blacked-out helms</a></li><li><a href="#services">Services</a></li><li><a href="#work">Gallery</a></li><li><a href="#area">Service area</a></li></ul></div>
         <div><h4>More</h4><ul><li><a href="https://umepayments.netlify.app/" target="_blank" rel="noopener">Pay an invoice</a></li><li><a href="https://www.instagram.com/universalmarineelectronics" target="_blank" rel="noopener">Instagram</a></li><li>Davie, FL</li><li>Stuart to Key West</li></ul></div>
       </div>
-      <a class="btn btn-primary btn-lg" href="#contact">Start a quote <svg><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-primary btn-lg" href="#contact">Start a quote</a>
     </div>
     <p class="foot-word" aria-hidden="true">Universal Marine</p>
     <div class="foot-bottom"><span>© <span id="yr">2026</span> Universal Marine Electronics Inc. · Davie, FL</span><span>NMEA MEI certified · Garmin authorized installer</span></div>
@@ -356,8 +347,8 @@
 </footer>
 
 <nav class="mbar" id="mbar" aria-label="Quick contact">
-  <a class="btn btn-glass" href="tel:+17863255690"><svg><use href="#i-phone"/></svg>Call</a>
-  <a class="btn btn-glass" href="sms:+17863255690">Text</a>
+  <a class="btn" href="tel:+17863255690"><svg><use href="#i-phone"/></svg>Call</a>
+  <a class="btn" href="sms:+17863255690">Text</a>
   <a class="btn btn-primary" href="#contact">Get a quote</a>
 </nav>
 

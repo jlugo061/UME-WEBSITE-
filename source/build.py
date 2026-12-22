@@ -40,6 +40,9 @@ if wi and 'wiring-11' in by_id:
 rest = [m for m in man if m not in feat]
 order = ['helm', 'blackout', 'starlink', 'radar', 'night', 'wiring', 'boats', 'fab', 'av', 'shop']
 cats = {c: sorted([m for m in rest if m['c'] == c], key=lambda m: m.get('added', ''), reverse=True) for c in order}
+FIRST = {'fab': ['fab-16', 'fab-02', 'fab-27', 'fab-09']}   # hands-on shots lead their category
+for c, ids in FIRST.items():
+    cats[c].sort(key=lambda m: ids.index(m['id']) if m['id'] in ids else len(ids))
 seq = list(feat)
 while any(cats.values()):
     for c in order:

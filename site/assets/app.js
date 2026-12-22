@@ -150,7 +150,7 @@ var STORIES = [
   function size() { if (pinned) { sec.style.height = (innerHeight + dist()) + 'px'; } }
   function render(i) {
     cur = i; var steps = STORIES[i][1];
-    strip.innerHTML = steps.map(function (s, k) { return '<figure><button type="button" data-k="' + k + '" aria-label="Step ' + (k + 1) + ', ' + s[1] + ': view full size"><img src="images/g/t/' + s[0] + '.webp" alt="' + s[1] + ': ' + s[2] + '" loading="lazy" decoding="async"></button><figcaption><b>' + s[1] + '</b>' + s[2] + '</figcaption></figure>'; }).join('');
+    strip.innerHTML = steps.map(function (s, k) { return '<figure><button type="button" data-k="' + k + '" aria-label="Step ' + (k + 1) + ', ' + s[1] + ': view full size"><img src="' + U('images/g/t/' + s[0] + '.webp') + '\" alt="' + s[1] + ': ' + s[2] + '" loading="lazy" decoding="async"></button><figcaption><b>' + s[1] + '</b>' + s[2] + '</figcaption></figure>'; }).join('');
     $$('#storyTabs .chip').forEach(function (c, j) { c.setAttribute('aria-pressed', j === i); });
     if (pinned) { size(); var top = sec.getBoundingClientRect().top + scrollY; if (scrollY > top) scrollTo(0, top); onScroll(); } else { track.scrollLeft = 0; upd(); }
   }
